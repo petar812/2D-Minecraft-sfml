@@ -10,6 +10,7 @@ find_package(SFML 3 REQUIRED COMPONENTS Graphics Window System)
 add_executable(MinecraftSFML
     src/main.cpp
     src/player.cpp
+    src/world.cpp
 )
 
 target_include_directories(MinecraftSFML 

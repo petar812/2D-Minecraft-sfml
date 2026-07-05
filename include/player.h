@@ -15,4 +15,6 @@ public:
   player();
   void move(float dx, float dy);
   void draw(sf::RenderWindow &window) const;
+  float getX() const;
+  float getY() const;
 };
